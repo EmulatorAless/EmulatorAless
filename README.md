@@ -48,6 +48,7 @@
 - Full stack developer focused on SaaS products.
 - I work across frontend, backend, mobile, APIs, auth and data.
 - I care about clear code, solid architecture, and shipping useful software.
+- Delivered TallerFlow with a React + Vite frontend on Vercel and a NestJS backend on Render.
 
 </td>
 <td width="50%" valign="top">
@@ -57,6 +58,7 @@
 - Desarrollador full stack enfocado en productos SaaS.
 - Trabajo en frontend, backend, móvil, APIs, auth y datos.
 - Me importa el código claro, la arquitectura sólida y entregar software útil.
+- Completé TallerFlow con frontend React + Vite en Vercel y backend NestJS en Render.
 
 </td>
 </tr>
@@ -64,9 +66,21 @@
 
 ---
 
+## 🚀 Selected projects · Proyectos destacados
+
+| 🇬🇧 English | 🇪🇸 Español |
+| :----------------------------------------- | :---------------------------------------------- |
+| **[TallerFlow](https://tallerflow-ec.vercel.app/) · Deployed SaaS platform.** Multi-workshop service orders, inspections, estimates, payments and customer tracking. Full stack development with React, TypeScript, Vite, NestJS, PostgreSQL, Prisma ORM and Supabase. Role-based access control (RBAC), audit trails and automated testing. Frontend on Vercel; backend on Render. | **[TallerFlow](https://tallerflow-ec.vercel.app/) · Plataforma SaaS desplegada.** Órdenes de servicio, inspecciones, presupuestos, pagos y seguimiento del cliente para múltiples talleres. Desarrollo full stack con React, TypeScript, Vite, NestJS, PostgreSQL, Prisma ORM y Supabase. Control de acceso por roles (RBAC), auditoría y pruebas automatizadas. Frontend en Vercel; backend en Render. |
+| **[Kivo](https://kivo-landing-page-mu.vercel.app/) · Mobile + AI.** React Native and Expo features, Node.js and Express services, Supabase authentication and RLS, Whisper + GPT voice integration and AWS deployment. | **[Kivo](https://kivo-landing-page-mu.vercel.app/) · Móvil + IA.** Funcionalidades con React Native y Expo, servicios Node.js y Express, autenticación y RLS con Supabase, integración de voz Whisper + GPT y despliegue en AWS. |
+| **[StageGO](https://q-sonic-demo.vercel.app/) · Multi-role music platform.** Built approximately 95% of the responsive frontend with React, TypeScript, Tailwind CSS and Firebase, including protected routes, dashboards, contracts, payments, chat and multimedia flows. | **[StageGO](https://q-sonic-demo.vercel.app/) · Plataforma musical multirrol.** Desarrollé aproximadamente el 95% del frontend responsivo con React, TypeScript, Tailwind CSS y Firebase, incluyendo rutas protegidas, dashboards, contratos, pagos, chat y flujos multimedia. |
+
+📄 **[Resume in English](https://alex-espana.vercel.app/cv/alex-cv-en.pdf)** · **[CV en español](https://alex-espana.vercel.app/cv/alex-cv-es.pdf)**
+
+---
+
 ## 🛠️ Tech stack · Stack tecnológico
 
-<!-- Order for recruiters: Frontend → Mobile → UI & Forms → Backend → Data & Services → Testing → Tools → AI Development -->
+<!-- Order for recruiters: Frontend → Mobile → UI & Forms → Backend → Data & Services → Cloud → Testing → Tools → AI Development -->
 
 ### 💻 Frontend
 
@@ -117,11 +131,22 @@
   <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
 </p>
 
-### 🧪 Testing
+### ☁️ Cloud & Deployment · Nube y despliegue
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
+</p>
+
+### 🧪 Testing · Pruebas
 
 <p>
   <img src="https://img.shields.io/badge/Vitest-00FF74?style=for-the-badge&logo=vitest&logoColor=black" alt="Vitest" />
+  <img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="React Testing Library" />
   <img src="./assets/playwright-badge.svg" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Supertest-333333?style=for-the-badge&logoColor=white" alt="Supertest" />
 </p>
 
 ### 🔧 Tools · Herramientas
@@ -151,6 +176,9 @@
 | 🖥️ Design web apps and user experiences | 🖥️ Diseñar apps web y experiencias de usuario |
 | 📱 Develop mobile apps with Expo | 📱 Desarrollar apps móviles con Expo |
 | ⚙️ Build backends, APIs, auth & data flows | ⚙️ Crear backends, APIs, auth y flujos de datos |
+| 🔐 Implement role-based access control and audit trails | 🔐 Implementar control de acceso por roles y auditoría |
+| 🧪 Write unit, component and end-to-end (E2E) tests | 🧪 Escribir pruebas unitarias, de componentes y de extremo a extremo (E2E) |
+| ☁️ Deploy frontends and backends to the cloud | ☁️ Desplegar frontends y backends en la nube |
 
 ---
 
@@ -167,7 +195,7 @@
 | Language / Idioma | Level / Nivel |
 | :---------------- | :------------------------ |
 | 🇪🇸 Español | Native / Nativo |
-| 🇬🇧 English | Intermediate · Intermedio |
+| 🇬🇧 English | Technical reading and documentation; basic conversation / Lectura técnica y documentación; conversación básica |
 
 ---
 
