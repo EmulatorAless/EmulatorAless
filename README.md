@@ -66,6 +66,21 @@
 
 ---
 
+## Professional experience · Experiencia profesional
+
+**Innomobs · Web Development & Technical SEO / Desarrollo web y SEO técnico · Nov–Dec 2026**
+
+| English | Español |
+| :--- | :--- |
+| Optimized production WordPress pages with accessible markup, JSON-LD and HTTP 301 redirects. Reached **99/100 desktop performance** in a local Lighthouse test on a service page. | Optimicé páginas WordPress en producción con mejoras de accesibilidad, JSON-LD y redirecciones HTTP 301. Alcancé **99/100 en rendimiento de escritorio** en una prueba local de Lighthouse en una página de servicios. |
+| Verified **14 websites over HTTPS** on the target server during a cPanel/WHM migration and reconciled **73,401 business emails**. Helped restore **three WordPress sites** using verified backups. | Verifiqué **14 sitios por HTTPS** en el servidor de destino durante una migración con cPanel/WHM y concilié **73.401 correos corporativos**. Apoyé la recuperación de **tres sitios WordPress** con respaldos verificados. |
+
+[View experience · Ver experiencia](https://alex-espana.vercel.app/#experience) · [Optimized page · Página optimizada](https://www.innomobs.com/agencia-seo-monterrey/)
+
+📄 **[Resume in English](https://alex-espana.vercel.app/cv/alex-cv-en.pdf)** · **[CV en español](https://alex-espana.vercel.app/cv/alex-cv-es.pdf)**
+
+---
+
 ## 🚀 Selected projects · Proyectos destacados
 
 | 🇬🇧 English | 🇪🇸 Español |
@@ -73,8 +88,6 @@
 | **[TallerFlow](https://tallerflow-ec.vercel.app/) · Deployed SaaS platform.** Multi-workshop service orders, inspections, estimates, payments and customer tracking. Full stack development with React, TypeScript, Vite, NestJS, PostgreSQL, Prisma ORM and Supabase. Role-based access control (RBAC), audit trails and automated testing. Frontend on Vercel; backend on Render. | **[TallerFlow](https://tallerflow-ec.vercel.app/) · Plataforma SaaS desplegada.** Órdenes de servicio, inspecciones, presupuestos, pagos y seguimiento del cliente para múltiples talleres. Desarrollo full stack con React, TypeScript, Vite, NestJS, PostgreSQL, Prisma ORM y Supabase. Control de acceso por roles (RBAC), auditoría y pruebas automatizadas. Frontend en Vercel; backend en Render. |
 | **[Kivo](https://kivo-landing-page-mu.vercel.app/) · Mobile + AI.** React Native and Expo features, Node.js and Express services, Supabase authentication and RLS, Whisper + GPT voice integration and AWS deployment. | **[Kivo](https://kivo-landing-page-mu.vercel.app/) · Móvil + IA.** Funcionalidades con React Native y Expo, servicios Node.js y Express, autenticación y RLS con Supabase, integración de voz Whisper + GPT y despliegue en AWS. |
 | **[StageGO](https://q-sonic-demo.vercel.app/) · Multi-role music platform.** Built approximately 95% of the responsive frontend with React, TypeScript, Tailwind CSS and Firebase, including protected routes, dashboards, contracts, payments, chat and multimedia flows. | **[StageGO](https://q-sonic-demo.vercel.app/) · Plataforma musical multirrol.** Desarrollé aproximadamente el 95% del frontend responsivo con React, TypeScript, Tailwind CSS y Firebase, incluyendo rutas protegidas, dashboards, contratos, pagos, chat y flujos multimedia. |
-
-📄 **[Resume in English](https://alex-espana.vercel.app/cv/alex-cv-en.pdf)** · **[CV en español](https://alex-espana.vercel.app/cv/alex-cv-es.pdf)**
 
 ---
 
@@ -88,6 +101,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
 </p>
 
 ### 💻 Frontend
@@ -147,6 +161,18 @@
   <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
   <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
 </p>
+
+### Web Operations & Technical SEO · Operaciones web y SEO técnico
+
+<p>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Lighthouse-C2412B?style=for-the-badge&logo=lighthouse&logoColor=white" alt="Lighthouse" />
+  <img src="https://img.shields.io/badge/cPanel%20%2F%20WHM-AC4010?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel / WHM" />
+  <img src="https://img.shields.io/badge/Apache-A51F46?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
+</p>
+
+JSON-LD · HTTP 301 · DNS · TLS · IMAP · SMTP
 
 ### 🧪 Testing · Pruebas
 
