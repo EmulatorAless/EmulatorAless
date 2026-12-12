@@ -8,8 +8,7 @@
 
 <br />
 
-🇬🇧 Building end-to-end SaaS products · Web, mobile & backend  
-🇪🇸 Construyendo productos SaaS de punta a punta · Web, móvil y backend
+**Alex España · Full Stack Developer**
 
 <br />
 
@@ -37,47 +36,24 @@
 
 ---
 
-## 🧭 About me · Sobre mí
+I build SaaS products, mobile apps and REST APIs. My work on production websites includes WordPress development, technical SEO and hosting migrations.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Desarrollo productos SaaS, aplicaciones móviles y APIs REST. Mi trabajo en sitios en producción incluye desarrollo WordPress, SEO técnico y migraciones de hosting.
 
-#### 🇬🇧 English
-
-- Full stack developer focused on SaaS products.
-- I work across frontend, backend, mobile, APIs, auth and data.
-- I care about clear code, solid architecture, and shipping useful software.
-- Delivered TallerFlow with a React + Vite frontend on Vercel and a NestJS backend on Render.
-
-</td>
-<td width="50%" valign="top">
-
-#### 🇪🇸 Español
-
-- Desarrollador full stack enfocado en productos SaaS.
-- Trabajo en frontend, backend, móvil, APIs, auth y datos.
-- Me importa el código claro, la arquitectura sólida y entregar software útil.
-- Completé TallerFlow con frontend React + Vite en Vercel y backend NestJS en Render.
-
-</td>
-</tr>
-</table>
+**[Resume in English](https://alex-espana.vercel.app/cv/alex-cv-en.pdf)** · **[CV en español](https://alex-espana.vercel.app/cv/alex-cv-es.pdf)**
 
 ---
 
 ## Professional experience · Experiencia profesional
 
-**Innomobs · Web Development & Technical SEO / Desarrollo web y SEO técnico · Nov–Dec 2026**
+**Innomobs · Web Development & Technical SEO / Desarrollo web y SEO técnico**
 
 | English | Español |
 | :--- | :--- |
 | Optimized production WordPress pages with accessible markup, JSON-LD and HTTP 301 redirects. Reached **99/100 desktop performance** in a local Lighthouse test on a service page. | Optimicé páginas WordPress en producción con mejoras de accesibilidad, JSON-LD y redirecciones HTTP 301. Alcancé **99/100 en rendimiento de escritorio** en una prueba local de Lighthouse en una página de servicios. |
 | Verified **14 websites over HTTPS** on the target server during a cPanel/WHM migration and reconciled **73,401 business emails**. Helped restore **three WordPress sites** using verified backups. | Verifiqué **14 sitios por HTTPS** en el servidor de destino durante una migración con cPanel/WHM y concilié **73.401 correos corporativos**. Apoyé la recuperación de **tres sitios WordPress** con respaldos verificados. |
 
-[View experience · Ver experiencia](https://alex-espana.vercel.app/#experience) · [Optimized page · Página optimizada](https://www.innomobs.com/agencia-seo-monterrey/)
-
-📄 **[Resume in English](https://alex-espana.vercel.app/cv/alex-cv-en.pdf)** · **[CV en español](https://alex-espana.vercel.app/cv/alex-cv-es.pdf)**
+[View experience · Ver experiencia](https://alex-espana.vercel.app/#experience)
 
 ---
 
@@ -109,8 +85,6 @@
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Angular-0F0F11?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
@@ -202,65 +176,9 @@ JSON-LD · HTTP 301 · DNS · TLS · IMAP · SMTP
 
 ---
 
-## 💼 What I do · Qué hago
-
-| 🇬🇧 English | 🇪🇸 Español |
-| :----------------------------------------- | :---------------------------------------------- |
-| 🚀 Build SaaS-style products end to end | 🚀 Crear productos tipo SaaS de punta a punta |
-| 🖥️ Design web apps and user experiences | 🖥️ Diseñar apps web y experiencias de usuario |
-| 📱 Develop mobile apps with Expo | 📱 Desarrollar apps móviles con Expo |
-| ⚙️ Build backends, APIs, auth & data flows | ⚙️ Crear backends, APIs, auth y flujos de datos |
-| 🔐 Implement role-based access control and audit trails | 🔐 Implementar control de acceso por roles y auditoría |
-| 🧪 Write unit, component and end-to-end (E2E) tests | 🧪 Escribir pruebas unitarias, de componentes y de extremo a extremo (E2E) |
-| ☁️ Deploy frontends and backends to the cloud | ☁️ Desplegar frontends y backends en la nube |
-
----
-
-## 💪 Soft skills · Habilidades blandas
-
-| 🇬🇧 English | 🇪🇸 Español |
-| :-------------------------------------------------------- | :--------------------------------------------------------------- |
-| Communication · Problem solving · Curiosity · Consistency | Comunicación · Resolución de problemas · Curiosidad · Constancia |
-
----
-
 ## 🌍 Languages · Idiomas
 
 | Language / Idioma | Level / Nivel |
 | :---------------- | :------------------------ |
 | 🇪🇸 Español | Native / Nativo |
-| 🇬🇧 English | Technical reading and documentation; basic conversation / Lectura técnica y documentación; conversación básica |
-
----
-
-## 🔗 Connect · Contacto
-
-🇬🇧 Find me online · 🇪🇸 Encuéntrame en línea
-
-<div align="center">
-
-<a href="https://alex-espana.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/alexander-emu/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://discord.com/users/908100116068573246" target="_blank">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
-&nbsp;
-<a href="mailto:alex.espa.emu@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-&nbsp;
-<a href="https://wa.me/593997432545" target="_blank">
-  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-</a>
-
-<br /><br />
-
-✨ Thanks for stopping by · Gracias por pasarte ✨
-
-</div>
+| 🇬🇧 English | Technical reading, documentation and basic conversation / Lectura técnica, documentación y conversación básica |
